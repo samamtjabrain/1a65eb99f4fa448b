@@ -1,0 +1,454 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 766
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:44.08,0:00:45.16,Default,,0,0,0,,Kids next door,
+Dialogue: 0,0:00:45.28,0:00:46.60,Default,,0,0,0,,as you all know too well,
+Dialogue: 0,0:00:46.68,0:00:48.40,Default,,0,0,0,,the delightful children\Nfrom down the Lane
+Dialogue: 0,0:00:48.48,0:00:50.08,Default,,0,0,0,,have been going to\Never greater lengths
+Dialogue: 0,0:00:50.16,0:00:51.96,Default,,0,0,0,,to stop us from\Ncapturing their fantastically
+Dialogue: 0,0:00:52.04,0:00:53.44,Default,,0,0,0,,delicious birthday cake.
+Dialogue: 0,0:00:53.72,0:00:56.28,Default,,0,0,0,,This year, they've tried to\Nevade us by fleeing the country.
+Dialogue: 0,0:00:56.36,0:00:58.92,Default,,0,0,0,,But, thanks to the 2x4\Ntechnology placer tracer
+Dialogue: 0,0:00:59.00,0:01:00.28,Default,,0,0,0,,numbuh 5 planted on them,
+Dialogue: 0,0:01:00.36,0:01:01.68,Default,,0,0,0,,we've pinpointed their location --
+Dialogue: 0,0:01:01.76,0:01:04.08,Default,,0,0,0,,a heavily fortified castle in\Nlower sprekenheim.
+Dialogue: 0,0:01:04.32,0:01:07.28,Default,,0,0,0,,Now all we need is a plan that\Nwill take the cake.
+Dialogue: 0,0:01:07.64,0:01:09.92,Default,,0,0,0,,I say we beat the crud out of them.
+Dialogue: 0,0:01:10.04,0:01:11.32,Default,,0,0,0,,Simple.
+Dialogue: 0,0:01:11.56,0:01:16.52,Default,,0,0,0,,We could ask them to share\Nthe cake really, really nicely!
+Dialogue: 0,0:01:16.88,0:01:18.80,Default,,0,0,0,,Simple-minded.
+Dialogue: 0,0:01:18.88,0:01:20.68,Default,,0,0,0,,Numbuh 5 says
+Dialogue: 0,0:01:20.76,0:01:23.28,Default,,0,0,0,,we go over there with\Nsome kind of giant robot
+Dialogue: 0,0:01:23.36,0:01:25.16,Default,,0,0,0,,so we don't get our butts kicked
+Dialogue: 0,0:01:25.24,0:01:27.04,Default,,0,0,0,,by the giant robot
+Dialogue: 0,0:01:27.12,0:01:29.40,Default,,0,0,0,,you know they got waiting for us.
+Dialogue: 0,0:01:29.48,0:01:33.04,Default,,0,0,0,,Or we could egg-inate them\Nwith a kajillion farm-fresh eggs,
+Dialogue: 0,0:01:33.12,0:01:35.28,Default,,0,0,0,,all loaded into\Nmy latest invention.
+Dialogue: 0,0:01:37.20,0:01:38.96,Default,,0,0,0,,Kids next door E.G.G.A.P.U.L.T.
+Dialogue: 0,0:01:39.08,0:01:40.40,Default,,0,0,0,,Enormous gizmo goopifies
+Dialogue: 0,0:01:40.48,0:01:41.08,Default,,0,0,0,,a lot of people
+Dialogue: 0,0:01:41.16,0:01:42.52,Default,,0,0,0,,using latest technology.
+Dialogue: 0,0:01:43.44,0:01:45.20,Default,,0,0,0,,Cakes are made out of eggs anyway,
+Dialogue: 0,0:01:45.28,0:01:46.52,Default,,0,0,0,,so the massive payload
+Dialogue: 0,0:01:46.60,0:01:49.36,Default,,0,0,0,,of egg yolk will totally goopify\Nthose delightful dorks
+Dialogue: 0,0:01:49.48,0:01:51.12,Default,,0,0,0,,without harming the cake.
+Dialogue: 0,0:01:51.56,0:01:54.20,Default,,0,0,0,,That is brilliant!
+Dialogue: 0,0:01:55.76,0:01:58.40,Default,,0,0,0,,This is stupid!
+Dialogue: 0,0:01:58.52,0:02:01.92,Default,,0,0,0,,Why did you put the\Nkajillion eggs in my room?!
+Dialogue: 0,0:02:02.04,0:02:04.16,Default,,0,0,0,,Well, I wasn't going to put\Nthem in my room.
+Dialogue: 0,0:02:04.32,0:02:05.12,Default,,0,0,0,,Getting late.
+Dialogue: 0,0:02:05.20,0:02:07.60,Default,,0,0,0,,We're all going to need some\Nshut-eye for tomorrow's mission.
+Dialogue: 0,0:02:07.68,0:02:08.40,Default,,0,0,0,,Yep.
+Dialogue: 0,0:02:08.48,0:02:09.76,Default,,0,0,0,,Have a good night, numbuh 1.
+Dialogue: 0,0:02:12.12,0:02:13.44,Default,,0,0,0,,Aah!
+Dialogue: 0,0:02:20.32,0:02:23.28,Default,,0,0,0,,Oh... come back here, you...
+Dialogue: 0,0:02:23.72,0:02:25.52,Default,,0,0,0,,That cake is mine...
+Dialogue: 0,0:02:25.92,0:02:26.72,Default,,0,0,0,,Hmm?
+Dialogue: 0,0:02:29.36,0:02:31.20,Default,,0,0,0,,Aaaah!
+Dialogue: 0,0:02:31.52,0:02:33.88,Default,,0,0,0,,Numbuh 1, what's going... On?
+Dialogue: 0,0:02:33.96,0:02:36.72,Default,,0,0,0,,Get these stupid things off me!
+Dialogue: 0,0:02:36.84,0:02:38.52,Default,,0,0,0,,Oh, man! My eggs!
+Dialogue: 0,0:02:38.68,0:02:39.84,Default,,0,0,0,,Chickees!
+Dialogue: 0,0:02:39.92,0:02:42.20,Default,,0,0,0,,Enough for everyone to cuddle
+Dialogue: 0,0:02:42.28,0:02:44.60,Default,,0,0,0,,and snuggle and love!
+Dialogue: 0,0:02:44.68,0:02:45.48,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:02:45.84,0:02:48.36,Default,,0,0,0,,Do you think these would make\Ndecent chicken fingers?
+Dialogue: 0,0:02:52.60,0:02:53.72,Default,,0,0,0,,Oh, look!
+Dialogue: 0,0:02:53.92,0:02:55.80,Default,,0,0,0,,The chickees have to go potty.
+Dialogue: 0,0:02:55.96,0:02:56.76,Default,,0,0,0,,Aah!
+Dialogue: 0,0:02:57.20,0:02:58.64,Default,,0,0,0,,Numbuh 5, the window.
+Dialogue: 0,0:02:58.72,0:03:01.12,Default,,0,0,0,,Numbuh 2, emergency turd-ification.
+Dialogue: 0,0:03:13.36,0:03:15.24,Default,,0,0,0,,Man, that was too close.
+Dialogue: 0,0:03:15.48,0:03:16.56,Default,,0,0,0,,Agreed, numbuh 5.
+Dialogue: 0,0:03:16.64,0:03:17.80,Default,,0,0,0,,Now let's get out of here.
+Dialogue: 0,0:03:17.88,0:03:19.88,Default,,0,0,0,,Eggs or no eggs, we have a mission.
+Dialogue: 0,0:03:20.36,0:03:22.28,Default,,0,0,0,,Since the farm-fresh\Nplan laid an egg,
+Dialogue: 0,0:03:22.36,0:03:24.00,Default,,0,0,0,,we'll go back to the default plan.
+Dialogue: 0,0:03:24.08,0:03:25.64,Default,,0,0,0,,We ask them to share?
+Dialogue: 0,0:03:25.72,0:03:28.36,Default,,0,0,0,,No, we beat the crud out of them.
+Dialogue: 0,0:03:28.56,0:03:30.40,Default,,0,0,0,,Yeah! Now you're talking!
+Dialogue: 0,0:03:30.56,0:03:32.56,Default,,0,0,0,,We blow in, storm the castle,
+Dialogue: 0,0:03:32.64,0:03:35.04,Default,,0,0,0,,kick their butts, and we're\Neating cake for lunch.
+Dialogue: 0,0:03:35.36,0:03:36.20,Default,,0,0,0,,Aaaah!
+Dialogue: 0,0:03:37.40,0:03:38.48,Default,,0,0,0,,You were saying?
+Dialogue: 0,0:03:40.08,0:03:42.44,Default,,0,0,0,,What is it with these things?!
+Dialogue: 0,0:03:42.68,0:03:46.00,Default,,0,0,0,,Aw, the chickees\Nthink he's their mommy.
+Dialogue: 0,0:03:46.72,0:03:49.36,Default,,0,0,0,,Hey, mommy, can I have\Na glass of milk?
+Dialogue: 0,0:03:52.32,0:03:54.60,Default,,0,0,0,,I am not a mommy!
+Dialogue: 0,0:03:56.44,0:04:00.44,Default,,0,0,0,,I think a certain\Nmommy's a little bit cranky.
+Dialogue: 0,0:04:06.80,0:04:07.60,Default,,0,0,0,,Ugh.
+Dialogue: 0,0:04:07.92,0:04:10.92,Default,,0,0,0,,Numbuh 5, location report, please.
+Dialogue: 0,0:04:11.20,0:04:13.32,Default,,0,0,0,,We got another 97 chicks...
+Dialogue: 0,0:04:13.64,0:04:15.80,Default,,0,0,0,,I mean clicks, before we...
+Dialogue: 0,0:04:15.88,0:04:19.16,Default,,0,0,0,,Oh, man, these stupid birds keep\Nmessing up my console.
+Dialogue: 0,0:04:19.28,0:04:21.40,Default,,0,0,0,,Relax, numbuh 5,\Nthey just want to help.
+Dialogue: 0,0:04:22.56,0:04:25.04,Default,,0,0,0,,Is that all these little rats\Nwith wings can do?
+Dialogue: 0,0:04:25.12,0:04:27.36,Default,,0,0,0,,I still say we should\Nshow them the fryer!
+Dialogue: 0,0:04:28.96,0:04:29.88,Default,,0,0,0,,What did I say?
+Dialogue: 0,0:04:30.00,0:04:30.92,Default,,0,0,0,,What did I say?
+Dialogue: 0,0:04:31.00,0:04:34.24,Default,,0,0,0,,Numbuh 2, we need an\Nimmediate potty drop, now!
+Dialogue: 0,0:04:45.40,0:04:46.20,Default,,0,0,0,,Whew!
+Dialogue: 0,0:04:47.28,0:04:48.04,Default,,0,0,0,,Ohhh!
+Dialogue: 0,0:04:48.16,0:04:49.40,Default,,0,0,0,,After bathroom break,
+Dialogue: 0,0:04:49.48,0:04:52.36,Default,,0,0,0,,the chickees need their\Nmommy to read them a story.
+Dialogue: 0,0:04:52.48,0:04:54.68,Default,,0,0,0,,I am not their mommy!
+Dialogue: 0,0:04:58.36,0:05:02.80,Default,,0,0,0,,And I am only\Nreading them one story.
+Dialogue: 0,0:05:03.76,0:05:04.72,Default,,0,0,0,,"Once upon a time,\Nthere was a little
+Dialogue: 0,0:05:04.84,0:05:05.92,Default,,0,0,0,,red riding hood,\Nand the wolf ate her.
+Dialogue: 0,0:05:06.00,0:05:06.76,Default,,0,0,0,,The end."
+Dialogue: 0,0:05:06.88,0:05:10.00,Default,,0,0,0,,The chickees want you\Nto read it slower, silly...
+Dialogue: 0,0:05:10.16,0:05:11.64,Default,,0,0,0,,especially Percy.
+Dialogue: 0,0:05:11.80,0:05:13.60,Default,,0,0,0,,Right, Percy?
+Dialogue: 0,0:05:14.64,0:05:15.44,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:05:15.52,0:05:16.76,Default,,0,0,0,,Numbuh 3,
+Dialogue: 0,0:05:17.12,0:05:19.92,Default,,0,0,0,,I know you think these\Nchicks are cute and cuddly
+Dialogue: 0,0:05:20.00,0:05:22.24,Default,,0,0,0,,and fluffy, but we're on a mission!
+Dialogue: 0,0:05:22.32,0:05:24.52,Default,,0,0,0,,It depends on\Nsuper-strict discipline,
+Dialogue: 0,0:05:24.60,0:05:26.00,Default,,0,0,0,,not cuddly fluffiness.
+Dialogue: 0,0:05:26.12,0:05:27.84,Default,,0,0,0,,I need a polished fighting force
+Dialogue: 0,0:05:27.92,0:05:30.16,Default,,0,0,0,,ready to jump when I say "jump"!
+Dialogue: 0,0:05:31.60,0:05:32.44,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:05:32.76,0:05:34.68,Default,,0,0,0,,Aaaah!
+Dialogue: 0,0:05:38.32,0:05:41.36,Default,,0,0,0,,Well, we're in the\Nright place anyways.
+Dialogue: 0,0:05:41.80,0:05:42.72,Default,,0,0,0,,That's it!
+Dialogue: 0,0:05:42.88,0:05:44.40,Default,,0,0,0,,I cannot run a mission with all
+Dialogue: 0,0:05:44.48,0:05:46.64,Default,,0,0,0,,these blasted birdies following me.
+Dialogue: 0,0:05:46.80,0:05:47.88,Default,,0,0,0,,That's okay.
+Dialogue: 0,0:05:47.96,0:05:50.64,Default,,0,0,0,,It's the chickees' TV time anyway.
+Dialogue: 0,0:05:52.08,0:05:53.12,Default,,0,0,0,,Aah!
+Dialogue: 0,0:05:57.60,0:05:58.60,Default,,0,0,0,,You're joking.
+Dialogue: 0,0:05:58.72,0:06:00.00,Default,,0,0,0,,All I had to do to get them
+Dialogue: 0,0:06:00.08,0:06:02.44,Default,,0,0,0,,to leave me alone was\Nto let them watch TV?
+Dialogue: 0,0:06:02.52,0:06:04.52,Default,,0,0,0,,Of course, silly!
+Dialogue: 0,0:06:04.60,0:06:06.76,Default,,0,0,0,,Well, why didn't you tell me?!
+Dialogue: 0,0:06:06.84,0:06:08.04,Default,,0,0,0,,Because...
+Dialogue: 0,0:06:08.12,0:06:12.16,Default,,0,0,0,,too much TV is bad for your\Nlittle bundles of joy.
+Dialogue: 0,0:06:12.72,0:06:15.20,Default,,0,0,0,,Whatever. Just leave\Nit running and come on.
+Dialogue: 0,0:06:15.28,0:06:16.08,Default,,0,0,0,,Okay!
+Dialogue: 0,0:06:16.32,0:06:19.84,Default,,0,0,0,,Make sure bing-bing doesn't pick\Non Mr. Freckles, Wendy Sue and...
+Dialogue: 0,0:06:19.92,0:06:22.84,Default,,0,0,0,,Today, numbuh 3!
+Dialogue: 0,0:06:22.92,0:06:25.04,Default,,0,0,0,,Mommy's still cranky.
+Dialogue: 0,0:06:28.00,0:06:29.16,Default,,0,0,0,,Ahh.
+Dialogue: 0,0:06:29.28,0:06:31.96,Default,,0,0,0,,I think we're\Nready for our close-up.
+Dialogue: 0,0:06:35.24,0:06:37.76,Default,,0,0,0,,Greetings, children of the world.
+Dialogue: 0,0:06:38.04,0:06:41.84,Default,,0,0,0,,We're so sorry to\Ninterrupt your stupid shows,
+Dialogue: 0,0:06:42.08,0:06:44.16,Default,,0,0,0,,but it's our birthday.
+Dialogue: 0,0:06:44.40,0:06:45.68,Default,,0,0,0,,So today
+Dialogue: 0,0:06:45.96,0:06:48.72,Default,,0,0,0,,you're going to sit\Nthere and watch us eat
+Dialogue: 0,0:06:48.80,0:06:52.12,Default,,0,0,0,,our fantastically\Ndelicious birthday cake
+Dialogue: 0,0:06:52.28,0:06:55.08,Default,,0,0,0,,that you'll never get to taste.
+Dialogue: 0,0:06:57.24,0:07:00.04,Default,,0,0,0,,You better save some room,\Nfreaks, 'cause you're going to be
+Dialogue: 0,0:07:00.12,0:07:02.64,Default,,0,0,0,,eating your words\Nalong with that cake.
+Dialogue: 0,0:07:02.84,0:07:05.72,Default,,0,0,0,,Um, we don't let them eat\Nthe cake, numbuh 2.
+Dialogue: 0,0:07:05.80,0:07:08.60,Default,,0,0,0,,Uh, provided we\Nlet you eat the cake,
+Dialogue: 0,0:07:08.68,0:07:10.88,Default,,0,0,0,,which we're not going to do.
+Dialogue: 0,0:07:10.96,0:07:13.28,Default,,0,0,0,,Man, you got to work on that.
+Dialogue: 0,0:07:13.56,0:07:14.80,Default,,0,0,0,,Oh, look...
+Dialogue: 0,0:07:15.12,0:07:19.80,Default,,0,0,0,,Nigel and his friends are here\Nto play with our presents.
+Dialogue: 0,0:07:19.96,0:07:20.80,Default,,0,0,0,,Knock it off.
+Dialogue: 0,0:07:20.88,0:07:23.08,Default,,0,0,0,,You know we don't\Nwant your presents.
+Dialogue: 0,0:07:23.32,0:07:26.28,Default,,0,0,0,,But our presents want you.
+Dialogue: 0,0:07:38.16,0:07:39.40,Default,,0,0,0,,What did I say before?
+Dialogue: 0,0:07:39.48,0:07:40.44,Default,,0,0,0,,Giant robot.
+Dialogue: 0,0:07:40.64,0:07:43.00,Default,,0,0,0,,Kids next door, battle stations!
+Dialogue: 0,0:07:51.16,0:07:51.92,Default,,0,0,0,,Uh-oh!
+Dialogue: 0,0:07:52.00,0:07:52.80,Default,,0,0,0,,Aah!
+Dialogue: 0,0:07:54.20,0:07:56.00,Default,,0,0,0,,Ohh-aah!
+Dialogue: 0,0:07:57.96,0:07:59.28,Default,,0,0,0,,Oh...
+Dialogue: 0,0:08:00.36,0:08:01.32,Default,,0,0,0,,Take this and that!
+Dialogue: 0,0:08:01.48,0:08:03.20,Default,,0,0,0,,Some of this and some of...\NAah!
+Dialogue: 0,0:08:04.72,0:08:06.80,Default,,0,0,0,,Aah ha ha ha ha!
+Dialogue: 0,0:08:08.00,0:08:08.80,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:10.08,0:08:11.08,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:11.20,0:08:12.08,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:08:13.36,0:08:16.92,Default,,0,0,0,,Okay, gift box,\Nprepare to be returned.
+Dialogue: 0,0:08:20.16,0:08:21.56,Default,,0,0,0,,Aah ha ha ha ha ha!
+Dialogue: 0,0:08:21.68,0:08:22.96,Default,,0,0,0,,Let me out!
+Dialogue: 0,0:08:23.88,0:08:24.88,Default,,0,0,0,,Ugh.
+Dialogue: 0,0:08:27.20,0:08:31.24,Default,,0,0,0,,Now it's time to play our\Nfavourite little game...
+Dialogue: 0,0:08:31.32,0:08:34.52,Default,,0,0,0,,pin the sword through the Nigel!
+Dialogue: 0,0:08:38.08,0:08:40.28,Default,,0,0,0,,Nighty-night, Nig...
+Dialogue: 0,0:08:40.36,0:08:41.44,Default,,0,0,0,,Aah!
+Dialogue: 0,0:08:43.32,0:08:45.24,Default,,0,0,0,,Hey, what are you... whoa!
+Dialogue: 0,0:08:49.92,0:08:52.68,Default,,0,0,0,,Check it out...\Nnumbuh 1's a chick magnet!
+Dialogue: 0,0:08:52.76,0:08:54.32,Default,,0,0,0,,Oh, just stop it.
+Dialogue: 0,0:08:56.64,0:08:59.04,Default,,0,0,0,,All right, guys, let's get him!
+Dialogue: 0,0:08:59.16,0:09:01.12,Default,,0,0,0,,For mommy!
+Dialogue: 0,0:09:03.96,0:09:05.56,Default,,0,0,0,,Aah!
+Dialogue: 0,0:09:16.28,0:09:17.08,Default,,0,0,0,,Ha ha!
+Dialogue: 0,0:09:17.56,0:09:18.36,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:19.36,0:09:20.24,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:09:20.88,0:09:21.68,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:09:22.08,0:09:23.52,Default,,0,0,0,,Whoopsie!
+Dialogue: 0,0:09:25.68,0:09:27.88,Default,,0,0,0,,Aah! Aah!
+Dialogue: 0,0:09:28.68,0:09:30.00,Default,,0,0,0,,Hyah!
+Dialogue: 0,0:09:34.28,0:09:35.36,Default,,0,0,0,,Aah!
+Dialogue: 0,0:09:35.60,0:09:37.44,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:09:39.28,0:09:41.08,Default,,0,0,0,,Nice job, chickees.
+Dialogue: 0,0:09:41.16,0:09:42.92,Default,,0,0,0,,Mommy's very proud.
+Dialogue: 0,0:09:43.12,0:09:44.72,Default,,0,0,0,,Now, then...
+Dialogue: 0,0:09:47.88,0:09:50.24,Default,,0,0,0,,Oh. Oh, that's okay, chickees.
+Dialogue: 0,0:09:50.36,0:09:52.00,Default,,0,0,0,,You can go take care of business.
+Dialogue: 0,0:09:52.12,0:09:53.52,Default,,0,0,0,,I can handle this.
+Dialogue: 0,0:09:56.00,0:09:58.92,Default,,0,0,0,,Every year, we go through the\Nsame thing with you brats
+Dialogue: 0,0:09:59.00,0:10:02.32,Default,,0,0,0,,refusing to share even one bite\Nof your delicious cake.
+Dialogue: 0,0:10:02.40,0:10:03.76,Default,,0,0,0,,So that's why this...
+Dialogue: 0,0:10:04.76,0:10:05.80,Default,,0,0,0,,year...
+Dialogue: 0,0:10:06.84,0:10:10.76,Default,,0,0,0,,This year, we're going to let\Nyou eat the whole cake
+Dialogue: 0,0:10:10.84,0:10:13.36,Default,,0,0,0,,all by yourselves.
+Dialogue: 0,0:10:13.96,0:10:15.32,Default,,0,0,0,,Huh?
+Dialogue: 0,0:10:15.48,0:10:19.36,Default,,0,0,0,,I mean, who are we to\Ninterrupt your special day?
+Dialogue: 0,0:10:19.52,0:10:22.00,Default,,0,0,0,,It's your cake. You deserve it.
+Dialogue: 0,0:10:22.40,0:10:23.52,Default,,0,0,0,,Come along, team.
+Dialogue: 0,0:10:23.60,0:10:25.88,Default,,0,0,0,,Are you out of your mind?
+Dialogue: 0,0:10:26.12,0:10:28.60,Default,,0,0,0,,We fly all the way\Nhere with these chicks
+Dialogue: 0,0:10:28.68,0:10:30.96,Default,,0,0,0,,and then there's\Nthe crash and then...
+Dialogue: 0,0:10:32.04,0:10:32.96,Default,,0,0,0,,Traitor!
+Dialogue: 0,0:10:37.16,0:10:40.12,Default,,0,0,0,,Uh, you know, numbuh 1 is right.
+Dialogue: 0,0:10:40.20,0:10:42.40,Default,,0,0,0,,You do deserve it.
+Dialogue: 0,0:10:42.88,0:10:46.28,Default,,0,0,0,,Uh... thank you.
+Dialogue: 0,0:10:48.56,0:10:50.32,Default,,0,0,0,,Ew, they're eating it!
+Dialogue: 0,0:11:20.48,0:11:21.32,Default,,0,0,0,,Aah!
+Dialogue: 0,0:11:22.00,0:11:24.76,Default,,0,0,0,,Attention, kids next door,\Nthis is numbuh 1
+Dialogue: 0,0:11:24.84,0:11:28.28,Default,,0,0,0,,on route to tree-house base\Nordering an immediate code l-62.
+Dialogue: 0,0:11:28.40,0:11:29.52,Default,,0,0,0,,This is not a drill.
+Dialogue: 0,0:11:29.60,0:11:31.40,Default,,0,0,0,,I repeat, this is not a drill.
+Dialogue: 0,0:11:31.72,0:11:32.60,Default,,0,0,0,,You ready?
+Dialogue: 0,0:11:32.68,0:11:33.84,Default,,0,0,0,,Let's do this.
+Dialogue: 0,0:11:35.20,0:11:38.16,Default,,0,0,0,,You have requested\Nemergency code l-62...
+Dialogue: 0,0:11:38.40,0:11:39.84,Default,,0,0,0,,total lockdown-ification.
+Dialogue: 0,0:11:40.20,0:11:42.40,Default,,0,0,0,,Kids next door operative numbuh 5,
+Dialogue: 0,0:11:42.48,0:11:44.24,Default,,0,0,0,,second-in-command of sector "V".
+Dialogue: 0,0:11:44.32,0:11:46.24,Default,,0,0,0,,Kids next door operative numbuh 2,
+Dialogue: 0,0:11:46.32,0:11:48.76,Default,,0,0,0,,2x4 technology officer\Nof sector "V".
+Dialogue: 0,0:11:48.92,0:11:49.72,Default,,0,0,0,,Confirmed.
+Dialogue: 0,0:11:49.84,0:11:51.76,Default,,0,0,0,,Please verify genetic code.
+Dialogue: 0,0:11:59.36,0:12:00.72,Default,,0,0,0,,Authorization accepted.
+Dialogue: 0,0:12:01.00,0:12:03.24,Default,,0,0,0,,Commencing tree-house\Nlockdown-ification.
+Dialogue: 0,0:12:09.24,0:12:10.80,Default,,0,0,0,,Cool!
+Dialogue: 0,0:12:11.00,0:12:11.68,Default,,0,0,0,,Come on!
+Dialogue: 0,0:12:11.76,0:12:12.84,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:12:15.24,0:12:17.20,Default,,0,0,0,,Commencing tree-house scan.
+Dialogue: 0,0:12:18.64,0:12:20.96,Default,,0,0,0,,Scans show no intruders.
+Dialogue: 0,0:12:21.12,0:12:23.12,Default,,0,0,0,,You got a visual on numbuh 1?
+Dialogue: 0,0:12:23.20,0:12:24.00,Default,,0,0,0,,Negative.
+Dialogue: 0,0:12:24.08,0:12:25.32,Default,,0,0,0,,He's not going to make it.
+Dialogue: 0,0:12:25.48,0:12:26.40,Default,,0,0,0,,He'll make it.
+Dialogue: 0,0:12:26.60,0:12:27.88,Default,,0,0,0,,Come on, come on!
+Dialogue: 0,0:12:28.04,0:12:28.84,Default,,0,0,0,,Where is he?
+Dialogue: 0,0:12:28.96,0:12:31.44,Default,,0,0,0,,If he doesn't get in, he'll be\Nlocked out until sunrise.
+Dialogue: 0,0:12:31.56,0:12:32.28,Default,,0,0,0,,Hold on.
+Dialogue: 0,0:12:32.36,0:12:34.04,Default,,0,0,0,,I-I think I see something.
+Dialogue: 0,0:12:35.12,0:12:36.24,Default,,0,0,0,,It's numbuh 1!
+Dialogue: 0,0:12:37.60,0:12:38.40,Default,,0,0,0,,Uh-oh!
+Dialogue: 0,0:12:39.60,0:12:40.40,Default,,0,0,0,,Look out!
+Dialogue: 0,0:12:40.48,0:12:41.56,Default,,0,0,0,,Aah!
+Dialogue: 0,0:12:46.88,0:12:48.60,Default,,0,0,0,,Numbuh 1!
+Dialogue: 0,0:12:48.68,0:12:50.44,Default,,0,0,0,,Numbuh 1!
+Dialogue: 0,0:12:52.52,0:12:55.24,Default,,0,0,0,,Numbuh 5 has got to\Nsay this for numbuh 1.
+Dialogue: 0,0:12:55.32,0:12:57.08,Default,,0,0,0,,He sure is lucky.
+Dialogue: 0,0:12:57.16,0:12:59.40,Default,,0,0,0,,Yeah, there's not a scratch on him.
+Dialogue: 0,0:12:59.60,0:13:01.68,Default,,0,0,0,,Why do you think\Nhe ordered the l-62?
+Dialogue: 0,0:13:01.84,0:13:03.04,Default,,0,0,0,,I don't have a...
+Dialogue: 0,0:13:03.44,0:13:05.36,Default,,0,0,0,,The tachymabob's\Npicked up an intruder!
+Dialogue: 0,0:13:05.44,0:13:06.72,Default,,0,0,0,,But that's impossible.
+Dialogue: 0,0:13:06.80,0:13:09.08,Default,,0,0,0,,You checked for intruders\Nbefore we locked down.
+Dialogue: 0,0:13:09.16,0:13:10.76,Default,,0,0,0,,Must be a malfunction,
+Dialogue: 0,0:13:11.08,0:13:13.76,Default,,0,0,0,,but I'm going to have\Na look around just in case.
+Dialogue: 0,0:13:13.84,0:13:16.24,Default,,0,0,0,,Numbuh 2, you stay\Nhere with numbuh 1.
+Dialogue: 0,0:13:16.32,0:13:18.20,Default,,0,0,0,,Don't leave him for a second.
+Dialogue: 0,0:13:18.48,0:13:21.88,Default,,0,0,0,,And, numbuh 4, go wake up\Nnumbuh 3, would you?
+Dialogue: 0,0:13:21.96,0:13:25.20,Default,,0,0,0,,She knows it's against the rules\Nto sleep through an l-62.
+Dialogue: 0,0:13:26.52,0:13:29.28,Default,,0,0,0,,No, thank you, big-bottom\Nrainbow monkey.
+Dialogue: 0,0:13:29.36,0:13:32.84,Default,,0,0,0,,I couldn't possibly eat another\Nchocolate eclair.
+Dialogue: 0,0:13:34.12,0:13:36.20,Default,,0,0,0,,Big... big-bottom rainbow monkey?
+Dialogue: 0,0:13:36.64,0:13:38.12,Default,,0,0,0,,Where are you?!
+Dialogue: 0,0:13:40.36,0:13:42.96,Default,,0,0,0,,Oh, there you are!
+Dialogue: 0,0:13:43.08,0:13:45.04,Default,,0,0,0,,How did you get way over there?
+Dialogue: 0,0:13:45.12,0:13:46.96,Default,,0,0,0,,Did you go for a jog?
+Dialogue: 0,0:13:47.20,0:13:49.52,Default,,0,0,0,,You don't have to\Nlose weight for me, silly.
+Dialogue: 0,0:13:49.60,0:13:50.60,Default,,0,0,0,,I'll always...
+Dialogue: 0,0:13:51.44,0:13:52.80,Default,,0,0,0,,What happened to your...
+Dialogue: 0,0:13:53.16,0:13:53.96,Default,,0,0,0,,Aah!
+Dialogue: 0,0:13:54.28,0:13:58.16,Default,,0,0,0,,Man, this piece of junk's got\Nme running around in circles.
+Dialogue: 0,0:13:58.84,0:14:00.32,Default,,0,0,0,,How could the intruder be...
+Dialogue: 0,0:14:00.40,0:14:01.20,Default,,0,0,0,,Aah!
+Dialogue: 0,0:14:01.52,0:14:02.72,Default,,0,0,0,,Numbuh 3!
+Dialogue: 0,0:14:03.12,0:14:03.88,Default,,0,0,0,,Ow! Ow! Ow!
+Dialogue: 0,0:14:03.96,0:14:05.00,Default,,0,0,0,,Cool down, numbuh 3.
+Dialogue: 0,0:14:05.08,0:14:06.00,Default,,0,0,0,,It's okay.
+Dialogue: 0,0:14:06.16,0:14:08.28,Default,,0,0,0,,Why don't you just sit down and...
+Dialogue: 0,0:14:08.44,0:14:09.92,Default,,0,0,0,,I can't!
+Dialogue: 0,0:14:10.00,0:14:11.68,Default,,0,0,0,,It hurts!
+Dialogue: 0,0:14:12.08,0:14:14.16,Default,,0,0,0,,All right, what's going down?
+Dialogue: 0,0:14:14.36,0:14:15.44,Default,,0,0,0,,Huh?
+Dialogue: 0,0:14:15.52,0:14:17.44,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:14:20.04,0:14:21.36,Default,,0,0,0,,Count Spankulot.
+Dialogue: 0,0:14:21.80,0:14:24.44,Default,,0,0,0,,But I thought he\Nwas locked up in jail.
+Dialogue: 0,0:14:24.52,0:14:27.12,Default,,0,0,0,,Looks like he's locked in\Nhere with us now.
+Dialogue: 0,0:14:28.20,0:14:30.32,Default,,0,0,0,,You got to delockify the\Ntree-house, numbuh 5.
+Dialogue: 0,0:14:30.48,0:14:31.64,Default,,0,0,0,,We've got to get out of here!
+Dialogue: 0,0:14:31.76,0:14:34.72,Default,,0,0,0,,I'm too young to be spanked!
+Dialogue: 0,0:14:34.92,0:14:35.96,Default,,0,0,0,,Can't be done.
+Dialogue: 0,0:14:36.04,0:14:39.04,Default,,0,0,0,,Once you're locked down,\Nyou're locked up until sunrise.
+Dialogue: 0,0:14:39.12,0:14:40.80,Default,,0,0,0,,But, in the meantime,
+Dialogue: 0,0:14:40.88,0:14:43.80,Default,,0,0,0,,let's get down to the med lab\Nto see if numbuh 1 is awake yet.
+Dialogue: 0,0:14:44.00,0:14:47.08,Default,,0,0,0,,Maybe he can tell us\Nhow the count escaped.
+Dialogue: 0,0:14:48.52,0:14:49.72,Default,,0,0,0,,I am not joking.
+Dialogue: 0,0:14:49.92,0:14:51.92,Default,,0,0,0,,We got to get our tails out of here,
+Dialogue: 0,0:14:52.00,0:14:55.20,Default,,0,0,0,,or else we're all going to\Nneed double-cheek transplants.
+Dialogue: 0,0:14:55.32,0:14:57.64,Default,,0,0,0,,Would you be quiet, numbuh 4?
+Dialogue: 0,0:15:00.84,0:15:02.16,Default,,0,0,0,,Numbuh 2!
+Dialogue: 0,0:15:03.52,0:15:05.00,Default,,0,0,0,,Yeow!
+Dialogue: 0,0:15:05.08,0:15:06.28,Default,,0,0,0,,Owie ow ow ow ow ow!
+Dialogue: 0,0:15:06.40,0:15:07.80,Default,,0,0,0,,Ooh, that hurts!
+Dialogue: 0,0:15:07.92,0:15:10.52,Default,,0,0,0,,What are you doing\Nout here in the hall?
+Dialogue: 0,0:15:10.68,0:15:14.16,Default,,0,0,0,,I-I just left the lab for\Na second to grab a snack.
+Dialogue: 0,0:15:14.44,0:15:15.92,Default,,0,0,0,,And when I came back,
+Dialogue: 0,0:15:16.00,0:15:18.48,Default,,0,0,0,,all I heard was that horrible laugh.
+Dialogue: 0,0:15:18.60,0:15:20.28,Default,,0,0,0,,And the next thing I knew,
+Dialogue: 0,0:15:20.48,0:15:21.76,Default,,0,0,0,,paddle city.
+Dialogue: 0,0:15:22.08,0:15:25.28,Default,,0,0,0,,Well, it serves you right for\Nleaving your post.
+Dialogue: 0,0:15:26.32,0:15:27.04,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:15:27.12,0:15:29.40,Default,,0,0,0,,You're lucky numbuh 1 is okay.
+Dialogue: 0,0:15:29.48,0:15:31.92,Default,,0,0,0,,We'll all be lucky to get out\Nof here with our butts still
+Dialogue: 0,0:15:32.04,0:15:33.08,Default,,0,0,0,,attached to our bodies.
+Dialogue: 0,0:15:37.96,0:15:39.56,Default,,0,0,0,,Aah ha ha!
+Dialogue: 0,0:15:44.56,0:15:46.76,Default,,0,0,0,,He's erecting a spanking-stein!
+Dialogue: 0,0:15:48.24,0:15:49.16,Default,,0,0,0,,How will we manage?
+Dialogue: 0,0:15:50.16,0:15:51.80,Default,,0,0,0,,It hurts already. What's the...
+Dialogue: 0,0:15:51.88,0:15:53.92,Default,,0,0,0,,Will you shut up?!
+Dialogue: 0,0:15:54.20,0:15:55.04,Default,,0,0,0,,Now, listen.
+Dialogue: 0,0:15:55.32,0:15:58.32,Default,,0,0,0,,I want you three to guard\Nnumbuh 1 with your lives.
+Dialogue: 0,0:15:58.40,0:16:00.28,Default,,0,0,0,,No snacks, no sleeping,
+Dialogue: 0,0:16:00.40,0:16:04.68,Default,,0,0,0,,and no crying like a baby about\Ngetting your heinie smacked!
+Dialogue: 0,0:16:05.24,0:16:08.00,Default,,0,0,0,,Numbuh 5, where are you going?
+Dialogue: 0,0:16:08.60,0:16:12.44,Default,,0,0,0,,I'm going to go give the Count\Na taste of his own medicine.
+Dialogue: 0,0:16:17.24,0:16:19.68,Default,,0,0,0,,Ha! I don't know\Nwho she's trying to fool.
+Dialogue: 0,0:16:19.88,0:16:20.96,Default,,0,0,0,,It's only a matter of time
+Dialogue: 0,0:16:21.04,0:16:23.40,Default,,0,0,0,,before the count spanks the\Ncrud out of me!
+Dialogue: 0,0:16:24.16,0:16:27.04,Default,,0,0,0,,I... I got to get out of this\Ntree-house now!
+Dialogue: 0,0:16:27.12,0:16:30.04,Default,,0,0,0,,I told you... lockdown\Nlasts until morning.
+Dialogue: 0,0:16:30.28,0:16:31.24,Default,,0,0,0,,No exceptions.
+Dialogue: 0,0:16:31.76,0:16:33.16,Default,,0,0,0,,You designed this tree-house,
+Dialogue: 0,0:16:33.24,0:16:35.60,Default,,0,0,0,,and you didn't put in an\Nemergency exit?!
+Dialogue: 0,0:16:35.76,0:16:37.64,Default,,0,0,0,,Um, no.
+Dialogue: 0,0:16:38.16,0:16:41.40,Default,,0,0,0,,Well, except for the quadruple\Nemergency bypass code.
+Dialogue: 0,0:16:41.48,0:16:44.04,Default,,0,0,0,,That'll override any tree-house\Ncomputer command.
+Dialogue: 0,0:16:44.12,0:16:45.72,Default,,0,0,0,,Why didn't you say so before?
+Dialogue: 0,0:16:45.80,0:16:48.96,Default,,0,0,0,,You have to use that code\Nso we can get out of here!
+Dialogue: 0,0:16:49.04,0:16:49.84,Default,,0,0,0,,I...
+Dialogue: 0,0:16:50.24,0:16:51.52,Default,,0,0,0,,I can't!
+Dialogue: 0,0:16:51.64,0:16:53.04,Default,,0,0,0,,Only numbuh 5 has the code,
+Dialogue: 0,0:16:53.12,0:16:55.12,Default,,0,0,0,,and she's not even\Nallowed to use it.
+Dialogue: 0,0:16:55.20,0:16:57.12,Default,,0,0,0,,Why in the name of crud not?!
+Dialogue: 0,0:16:57.48,0:16:58.56,Default,,0,0,0,,It's the rule.
+Dialogue: 0,0:16:58.72,0:17:01.80,Default,,0,0,0,,The code's so important,\Nno one's allowed to use it.
+Dialogue: 0,0:17:01.88,0:17:04.52,Default,,0,0,0,,That's the stupidest thing\NI've ever heard!
+Dialogue: 0,0:17:04.76,0:17:06.64,Default,,0,0,0,,Hey, where you going?
+Dialogue: 0,0:17:07.04,0:17:10.12,Default,,0,0,0,,The sooner I can convince\Nnumbuh 5 to use that code,
+Dialogue: 0,0:17:10.24,0:17:13.88,Default,,0,0,0,,the sooner my butt will be out of\NCount Spankulot's range.
+Dialogue: 0,0:17:14.28,0:17:17.00,Default,,0,0,0,,But numbuh 5 ordered\Nus to stay here.
+Dialogue: 0,0:17:17.12,0:17:19.04,Default,,0,0,0,,Forget orders!\NI'm gonna...
+Dialogue: 0,0:17:19.12,0:17:21.52,Default,,0,0,0,,Numbuh 4, you stay here.
+Dialogue: 0,0:17:21.68,0:17:23.84,Default,,0,0,0,,I'll find numbuh 5 myself.
+Dialogue: 0,0:17:24.28,0:17:25.08,Default,,0,0,0,,Oh!
+Dialogue: 0,0:17:25.44,0:17:28.44,Default,,0,0,0,,I'm never going to find\NSpankulot with this thing.
+Dialogue: 0,0:17:28.72,0:17:32.16,Default,,0,0,0,,Now it says there are three\Nintruders in the tree-house.
+Dialogue: 0,0:17:32.24,0:17:34.20,Default,,0,0,0,,Stupid piece of junk!
+Dialogue: 0,0:17:35.76,0:17:38.36,Default,,0,0,0,,You're running out\Nof options, numbuh 5.
+Dialogue: 0,0:17:38.60,0:17:41.92,Default,,0,0,0,,Numbuh 1 is unconscious,\Nthe others are useless,
+Dialogue: 0,0:17:42.08,0:17:43.52,Default,,0,0,0,,I can't find the Count,
+Dialogue: 0,0:17:43.76,0:17:46.80,Default,,0,0,0,,and we're locked in the\Ntree-house with no way out.
+Dialogue: 0,0:17:48.16,0:17:52.20,Default,,0,0,0,,I could always use the quadruple\Nemergency bypass code.
+Dialogue: 0,0:17:52.36,0:17:54.20,Default,,0,0,0,,Oh, what am I thinking?
+Dialogue: 0,0:17:54.44,0:17:57.44,Default,,0,0,0,,I'm not supposed to use that\Nunder any condition.
+Dialogue: 0,0:17:57.72,0:18:00.32,Default,,0,0,0,,There's got to be another way.
+Dialogue: 0,0:18:00.56,0:18:01.88,Default,,0,0,0,,Aaaah!
+Dialogue: 0,0:18:05.88,0:18:09.16,Default,,0,0,0,,Looks like I've\Ngot no other choice.
+Dialogue: 0,0:18:09.48,0:18:13.92,Default,,0,0,0,,Man, numbuh 1 would freak\Nif he knew I was going to do this.
+Dialogue: 0,0:18:14.00,0:18:17.04,Default,,0,0,0,,Numbuh 5, I think you dropped this.
+Dialogue: 0,0:18:17.20,0:18:18.20,Default,,0,0,0,,Numbuh 1!
+Dialogue: 0,0:18:18.40,0:18:21.32,Default,,0,0,0,,Oh, man, am I glad to see you!
+Dialogue: 0,0:18:21.52,0:18:22.88,Default,,0,0,0,,But don't bother with that thing.
+Dialogue: 0,0:18:22.96,0:18:24.08,Default,,0,0,0,,It's useless.
+Dialogue: 0,0:18:24.44,0:18:26.96,Default,,0,0,0,,Nonsense. It's working fine.
+Dialogue: 0,0:18:27.32,0:18:28.60,Default,,0,0,0,,See?
+Dialogue: 0,0:18:29.44,0:18:31.44,Default,,0,0,0,,Nah, it's still busted.
+Dialogue: 0,0:18:31.60,0:18:34.16,Default,,0,0,0,,It says there's an\Nintruder in this room,
+Dialogue: 0,0:18:34.36,0:18:36.44,Default,,0,0,0,,but we're the only ones in here.
+Dialogue: 0,0:18:36.52,0:18:38.36,Default,,0,0,0,,Then one of us must be...
+Dialogue: 0,0:18:40.48,0:18:43.72,Default,,0,0,0,,A Spank-happy vampire!
+Dialogue: 0,0:18:43.92,0:18:45.72,Default,,0,0,0,,Whoa-ho-ho!
+Dialogue: 0,0:18:45.84,0:18:47.24,Default,,0,0,0,,Aaaaaaah! Ooh!
+Dialogue: 0,0:18:47.36,0:18:48.72,Default,,0,0,0,,I got to tell the others!
+Dialogue: 0,0:18:50.00,0:18:51.40,Default,,0,0,0,,What's it?\NWhat's wrong?
+Dialogue: 0,0:18:51.52,0:18:52.68,Default,,0,0,0,,It's numbuh 1!
+Dialogue: 0,0:18:52.84,0:18:54.56,Default,,0,0,0,,He's a vampire!
+Dialogue: 0,0:18:55.96,0:18:58.32,Default,,0,0,0,,I come in the night to spank
+Dialogue: 0,0:18:58.44,0:19:01.60,Default,,0,0,0,,all naughty children\Nwho break the rules.
+Dialogue: 0,0:19:01.68,0:19:04.60,Default,,0,0,0,,And you have been bad, numbuh 5.
+Dialogue: 0,0:19:04.80,0:19:07.56,Default,,0,0,0,,Numbuh 5 has been bad?
+Dialogue: 0,0:19:07.80,0:19:11.80,Default,,0,0,0,,Those who use the quadruple\Nemergency bypass code must be
+Dialogue: 0,0:19:11.88,0:19:13.84,Default,,0,0,0,,punished and transformed,
+Dialogue: 0,0:19:13.92,0:19:16.16,Default,,0,0,0,,just like the other\Nnaughty children
+Dialogue: 0,0:19:16.24,0:19:17.88,Default,,0,0,0,,in this tree-house.
+Dialogue: 0,0:19:18.08,0:19:21.12,Default,,0,0,0,,You have been bad!
+Dialogue: 0,0:19:21.28,0:19:24.36,Default,,0,0,0,,And must be punished!
+Dialogue: 0,0:19:24.68,0:19:26.64,Default,,0,0,0,,Isn't that right,
+Dialogue: 0,0:19:26.72,0:19:29.88,Default,,0,0,0,,big-bottom vampire monkey?
+Dialogue: 0,0:19:30.16,0:19:31.32,Default,,0,0,0,,Aaaaaaaah!
+Dialogue: 0,0:19:35.08,0:19:35.88,Default,,0,0,0,,Huh!
+Dialogue: 0,0:19:43.92,0:19:47.32,Default,,0,0,0,,Numbuh 1, Count\NSpankulot did this to you.
+Dialogue: 0,0:19:47.40,0:19:49.48,Default,,0,0,0,,You'd never spank another kid.
+Dialogue: 0,0:19:49.68,0:19:51.48,Default,,0,0,0,,You've got to fight it!
+Dialogue: 0,0:19:51.76,0:19:55.08,Default,,0,0,0,,But I must spank naughty...
+Dialogue: 0,0:19:55.16,0:19:56.92,Default,,0,0,0,,I... I...
+Dialogue: 0,0:19:57.44,0:19:58.24,Default,,0,0,0,,No!
+Dialogue: 0,0:19:58.56,0:20:01.20,Default,,0,0,0,,You have been bad and shall feel
+Dialogue: 0,0:20:01.28,0:20:04.52,Default,,0,0,0,,the stingy wrath of\NNigel Spankulot!
+Dialogue: 0,0:20:04.60,0:20:05.60,Default,,0,0,0,,Not tonight!
+Dialogue: 0,0:20:06.08,0:20:08.12,Default,,0,0,0,,What?! Why not?
+Dialogue: 0,0:20:08.32,0:20:11.00,Default,,0,0,0,,Because tonight is over!
+Dialogue: 0,0:20:12.80,0:20:13.64,Default,,0,0,0,,What?!
+Dialogue: 0,0:20:14.80,0:20:17.04,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:20:19.68,0:20:21.48,Default,,0,0,0,,Aaah!
+Dialogue: 0,0:20:21.68,0:20:23.84,Default,,0,0,0,,Yiiiiii!
+Dialogue: 0,0:20:24.24,0:20:27.00,Default,,0,0,0,,Aaaah!
+Dialogue: 0,0:20:27.16,0:20:30.48,Default,,0,0,0,,Yaah!
+Dialogue: 0,0:20:31.36,0:20:36.32,Default,,0,0,0,,So, for sending me to this jail,\NI used my evil hypnotic powers
+Dialogue: 0,0:20:36.40,0:20:38.16,Default,,0,0,0,,to lure numbuh 1 here,
+Dialogue: 0,0:20:38.24,0:20:42.24,Default,,0,0,0,,where I administered the\Nhand of justice to his backside!
+Dialogue: 0,0:20:42.44,0:20:45.12,Default,,0,0,0,,But this time, I removed my glove
+Dialogue: 0,0:20:45.28,0:20:47.08,Default,,0,0,0,,in order to transform him
+Dialogue: 0,0:20:47.16,0:20:50.72,Default,,0,0,0,,into a spank-happy\Nvampire like myself!
+Dialogue: 0,0:20:51.68,0:20:56.28,Default,,0,0,0,,And the only way to transform\Nhimself back is to spank me!
+Dialogue: 0,0:20:57.28,0:21:00.00,Default,,0,0,0,,But I'm in here and he's out there.
+Dialogue: 0,0:21:02.16,0:21:04.24,Default,,0,0,0,,So, can I join your club now?
+Dialogue: 0,0:21:04.32,0:21:05.88,Default,,0,0,0,,Huh? Can I? Can I? Huh? Huh?
+Dialogue: 0,0:21:05.96,0:21:07.76,Default,,0,0,0,,Ple-e-e-e-ase?
+Dialogue: 0,0:21:07.92,0:21:09.16,Default,,0,0,0,,Forget it.
+Dialogue: 0,0:21:09.24,0:21:12.48,Default,,0,0,0,,We got a rule...\Nno vampires in the club.
+Dialogue: 0,0:21:12.80,0:21:14.80,Default,,0,0,0,,Forget the rules!
+Dialogue: 0,0:21:14.96,0:21:17.08,Default,,0,0,0,,- All right, man!\N- You're in!
+Dialogue: 0,0:21:17.28,0:21:18.84,Default,,0,0,0,,Excellent!
+Dialogue: 0,0:21:19.08,0:21:20.68,Default,,0,0,0,,I'm in the club!
+Dialogue: 0,0:21:21.00,0:21:22.36,Default,,0,0,0,,Hold it, Count.
+Dialogue: 0,0:21:22.72,0:21:23.44,Default,,0,0,0,,Huh?
+Dialogue: 0,0:21:23.52,0:21:26.96,Default,,0,0,0,,You just broke the rules, baby.
+Dialogue: 0,0:21:27.12,0:21:28.84,Default,,0,0,0,,Looks like you...
+Dialogue: 0,0:21:28.92,0:21:30.24,Default,,0,0,0,,Could use...
+Dialogue: 0,0:21:30.32,0:21:31.64,Default,,0,0,0,,A good...
+Dialogue: 0,0:21:31.72,0:21:33.56,Default,,0,0,0,,Spanking!
+Dialogue: 0,0:21:33.96,0:21:34.76,Default,,0,0,0,,Aaaah!
